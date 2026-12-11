@@ -5,7 +5,6 @@ import {
   AppSettingsEditor,
   ControlsTab,
   CustomPauseScreen,
-  EditorScreen,
   CapcomBackground,
   KonamiBackground,
   NeoGeoBackground,
@@ -18,6 +17,7 @@ import {
   SaveWhiteImage,
   SettingsAppWhiteImage,
   TEXT_IDS,
+  ViewControlsEditor,
 } from '@webrcade/app-common';
 
 import './style.scss';
@@ -212,7 +212,7 @@ export class NeoPauseScreen extends Component {
         />
       ) : null}
       {mode === ModeEnum.CONTROLS ? (
-        <EditorScreen
+        <ViewControlsEditor
           inputs={inputs}
           keyInputs={keyInputs}
           onClose={closeCallback}
